@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Indicator Map Explorer</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="title">Indicator Map Explorer</div>
+    <div class="hint">Choose mode, cluster, then indicator.</div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-title">Mode</div>
+        <div class="mode-toggle">
+          <button id="greenBtn" class="mode-btn active" type="button">Green</button>
+          <button id="redBtn" class="mode-btn" type="button">Red</button>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">Cluster</div>
+        <select id="clusterSelect">
+          <option value="Cluster_0">Cluster_0</option>
+          <option value="Cluster_1">Cluster_1</option>
+          <option value="Cluster_2">Cluster_2</option>
+          <option value="Cluster_3">Cluster_3</option>
+          <option value="Cluster_4">Cluster_4</option>
+          <option value="Cluster_5">Cluster_5</option>
+          <option value="Cluster_6">Cluster_6</option>
+          <option value="Cluster_7">Cluster_7</option>
+          <option value="Cluster_8">Cluster_8</option>
+          <option value="Cluster_9">Cluster_9</option>
+          <option value="Cluster_10">Cluster_10</option>
+          <option value="Cluster_11">Cluster_11</option>
+          <option value="Cluster_12">Cluster_12</option>
+          <option value="Cluster_13">Cluster_13</option>
+          <option value="Cluster_14">Cluster_14</option>
+          <option value="Cluster_15">Cluster_15</option>
+          <option value="Cluster_16">Cluster_16</option>
+          <option value="Cluster_17">Cluster_17</option>
+          <option value="Cluster_18">Cluster_18</option>
+          <option value="Cluster_19">Cluster_19</option>
+        </select>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">Groups & Indicators</div>
+        <input id="searchInput" type="text" placeholder="Search indicator..." />
+      </div>
+
+      <div id="groupList" class="group-list"></div>
+    </aside>
+
+    <main id="map"></main>
+
+    <aside class="panel">
+      <div class="panel-header">
+        <div id="panelTitle">Select an indicator</div>
+        <div id="panelSubtitle"></div>
+      </div>
+
+      <div id="panelBody" class="panel-body">
+        <div class="muted">Pick an indicator from the left list.</div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
